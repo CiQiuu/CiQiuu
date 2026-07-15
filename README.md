@@ -1,8 +1,8 @@
-# Hi, I'm Christopher Quiros 👋
+# Christopher Quiros
 
-Electronics Engineer with a passion for building reliable hardware and software systems, from digital logic and embedded Linux to communication protocols and real-time applications.
+Electronics Engineer. I work close to the hardware: RTL verification, PCB design, embedded Linux, real-time systems.
 
-I enjoy working close to the hardware, from RTL verification and PCB design to embedded Linux and real-time systems. I adapt quickly to new technologies and enjoy mastering unfamiliar tools through hands-on engineering work, and I approach every project with discipline, curiosity, and a commitment to continuous improvement.
+Most of my projects start with the same question: how does this actually work under the hood. I pick up new tools fast because I usually have to; university projects rarely give you the luxury of already knowing the stack.
 
 ---
 
@@ -62,14 +62,14 @@ I enjoy working close to the hardware, from RTL verification and PCB design to e
 
 ## Featured Projects
 
--  CSP/AX.25 Link Capacity Enhancement for Space Robotics
--  IEEE-754 Floating-Point Multiplier Verification using UVM
--  PCB Test Platform for a 65 nm RISC-V Microcontroller
--  Smart Traffic Crossing with Edge AI
+- CSP/AX.25 Link Capacity Enhancement for Space Robotics
+- IEEE-754 Floating-Point Multiplier Verification using UVM
+- PCB Test Platform for a 65 nm RISC-V Microcontroller
+- Smart Traffic Crossing with Edge AI
 
 ---
 
-## Connect with Me
+## Contact
 
--  LinkedIn: https://www.linkedin.com/in/christopher-quiros-c
--  Email: chrisquirosc@gmail.com
+- LinkedIn: https://www.linkedin.com/in/christopher-quiros-c
+- Email: chrisquirosc@gmail.com
