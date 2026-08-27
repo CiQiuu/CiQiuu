@@ -8,15 +8,11 @@ Most of my projects start with the same question: how does this actually work un
 
 ## Areas of Interest
 
-- Embedded Systems
-- Embedded Linux
+- Embedded Systems/Linux
 - Digital Design (RTL)
 - Functional Verification (SystemVerilog/UVM)
 - FPGA Development
-- Computer Architecture
 - Telecommunications
-- Embedded AI
-- Real-Time Systems
 
 ---
 
